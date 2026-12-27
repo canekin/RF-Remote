@@ -1,6 +1,6 @@
 # RF REMOTE
 
-ESP32-C3 (0.42" OLED) ve CC1101 Sub-GHz alici-verici modulu kullanilarak gelistirilmis, **acilir acilmaz secili kumandayi otomatik gonderen**, fiziksel buton ve Web arayuzune sahip tasinabilir bir **Sub-GHz RF kumanda kopyalayici / verici** projesidir.
+ESP32-C3 (0.42" OLED) ve CC1101 Sub-GHz alici-verici modulu kullanilarak gelistirilmis, **Secili kumandayi otomatik gonderen**, fiziksel buton ve Web arayuzune sahip tasinabilir bir **Sub-GHz RF kumanda kopyalayici / verici** projesidir.
 
 Garaj kapilari, bariyerler, kepenkler, uzaktan kumandali prizler ve sabit kodlu / ham (RAW) OOK RF sinyali kullanan diger tum sistemler icin kullanilabilir.
 
